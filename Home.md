@@ -1,2 +1,3 @@
 Welcome to the DCS-Weather-Forecast wiki!
 In this wiki we will discuss the weather phenomena in DCS Word.
+* [Gaussian Distribution Coordinates](https://github.com/derbuur/DCS-Weather-Forecast/wiki/Coordination-of-the-Gaussian-Distribution-formula)
