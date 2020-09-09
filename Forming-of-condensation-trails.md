@@ -1,0 +1,2 @@
+Condensation trails in DCS are formed by an ambient temperature of -40°C. The ambient temperature in DCS is linear between the ground temperature and the fixed temperature at the beginning of the Troposphere. This temperature is -56.5°C at 11.000 m above sea level. From this the temperature forming condensation trails is only depend on the ground temperature which is a fix input in the mission editor.
+ ![condensation trail forming height and ground temperature](https://github.com/derbuur/DCS-Weather-Forecast/blob/master/wikipictures/condensationtrail.png)
